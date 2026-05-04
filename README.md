@@ -1,1 +1,1 @@
-https://iisaltyf.github.io/COMP484_Project3
+https://iisaltyf.github.io/comp484-Project3/
